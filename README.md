@@ -1031,34 +1031,6 @@ h1 {
 
 ---
 
-## line-height
-
-Controls the spacing between lines of text.
-
-It improves readability.
-
-```css
-p {
-  line-height: 1.6;
-}
-```
-
----
-
-## overflow
-
-Controls what happens when content exceeds an element's size.
-
-It can show, hide, scroll, or auto-scroll the content.
-
-```css
-div {
-  overflow: auto;
-}
-```
-
----
-
 ## opacity
 
 Controls the transparency of an element.
@@ -1140,3 +1112,411 @@ It works together with `@keyframes`.
   animation: bounce 2s infinite;
 }
 ```
+
+<h1 style="color:#ffaa80 ;font-size: 29px; ">Javascript</h1>
+
+<h3 style="color:#72a8a6; ">
+conditional statements </h3>
+
+- if
+- else
+- else if
+
+<h5>if</h5>
+
+say like if this happening then this code will run
+
+```
+if (age === 0) {
+    console.log("You are a baby 👶🍼");
+  }
+```
+
+( )
+
+if age === 0 then do this
+you are a baby
+
+soo input: 0;
+output: you are a baby:
+
+<style>
+p {
+  color: #f0c273dc;
+}
+</style>
+
+<h5>else</h5>
+
+say like if is is not possible than use this it is not maditory
+
+```else {
+    console.log("Invalid age");
+  }
+```
+
+input :55j;
+output:invalid (the else runs);
+
+<h5>else if</h5>
+
+it say like if a > 0 print yes
+it say like if a > 0 print nutral
+
+what if a is 2 print yes
+what if a is 2 print neutral
+what if a is -12 print no
+
+we can use if and else only once so how can we print by using else if
+
+```
+ else if (age === 0) {
+    console.log("nuetral");
+  }
+```
+
+output:nuetral;
+
+# Functions
+
+A **function** is a block of code that you can **write once and use many times**.
+
+### The Problem 🤔
+
+Suppose you want to print "Hello" 100 times.
+
+Without a function:
+
+```js
+console.log("Hello");
+console.log("Hello");
+console.log("Hello");
+// ...
+```
+
+You keep writing the same code again and again.
+
+---
+
+### Function
+
+A function stores the code so you can call it whenever you need.
+
+### Syntax
+
+```js
+function functionName() {}
+```
+
+### Example
+
+```js
+function sayHello() {
+  console.log("Hello");
+}
+
+sayHello();
+sayHello();
+sayHello();
+```
+
+### Output
+
+```
+Hello
+Hello
+Hello
+```
+
+---
+
+# Loops
+
+A loop repeats a block of code automatically.
+
+### The Problem 🤔
+
+Suppose you want to print numbers from 1 to 5.
+
+Without a loop:
+
+```js
+console.log(1);
+console.log(2);
+console.log(3);
+console.log(4);
+console.log(5);
+```
+
+Lots of repeated code!
+
+---
+
+# `for` Loop
+
+Use a `for` loop when you know **how many times** you want to repeat.
+
+### Syntax
+
+```js
+for (start; condition; update) {}
+```
+
+### Example
+
+```js
+for (let i = 1; i <= 5; i++) {
+  console.log(i);
+}
+```
+
+### Output
+
+```
+1
+2
+3
+4
+5
+```
+
+---
+
+# `while` Loop
+
+Use a `while` loop when you want to repeat **until a condition becomes false**.
+
+### Syntax
+
+```js
+while (condition) {}
+```
+
+### Example
+
+```js
+let i = 1;
+
+while (i <= 5) {
+  console.log(i);
+  i++;
+}
+```
+
+### Output
+
+```
+1
+2
+3
+4
+5
+```
+
+---
+
+# `do...while` Loop
+
+A `do...while` loop runs the code **at least once**, then checks the condition.
+
+### Syntax
+
+```js
+do {} while (condition);
+```
+
+### Example
+
+```js
+let i = 1;
+
+do {
+  console.log(i);
+  i++;
+} while (i <= 5);
+```
+
+### Output
+
+```
+1
+2
+3
+4
+5
+```
+
+---
+
+# Arrays
+
+An array stores **multiple values in one variable**.
+
+### The Problem 🤔
+
+Without an array:
+
+```js
+let fruit1 = "Apple";
+let fruit2 = "Banana";
+let fruit3 = "Mango";
+```
+
+Too many variables!
+
+---
+
+### Array
+
+```js
+let fruits = ["Apple", "Banana", "Mango"];
+```
+
+Now everything is stored in one variable.
+
+---
+
+# Types of Arrays
+
+### String Array
+
+```js
+let fruits = ["Apple", "Banana", "Mango"];
+```
+
+### Number Array
+
+```js
+let marks = [90, 85, 70];
+```
+
+### Boolean Array
+
+```js
+let values = [true, false, true];
+```
+
+### Mixed Array
+
+```js
+let data = ["John", 20, true];
+```
+
+---
+
+# Accessing Array Elements
+
+Arrays start from **index 0**.
+
+```js
+let fruits = ["Apple", "Banana", "Mango"];
+
+console.log(fruits[0]);
+console.log(fruits[1]);
+console.log(fruits[2]);
+```
+
+### Output
+
+```
+Apple
+Banana
+Mango
+```
+
+---
+
+# `length`
+
+`length` tells you **how many items are in an array**.
+
+```js
+let fruits = ["Apple", "Banana", "Mango"];
+
+console.log(fruits.length);
+```
+
+### Output
+
+```
+3
+```
+
+---
+
+# `indexOf()`
+
+`indexOf()` tells you the **position (index)** of an item.
+
+```js
+let fruits = ["Apple", "Banana", "Mango"];
+
+console.log(fruits.indexOf("Banana"));
+```
+
+### Output
+
+```
+1
+```
+
+If the item isn't found:
+
+```
+-1
+```
+
+---
+
+# `for...of` Loop
+
+A `for...of` loop is used to **go through every item in an array**.
+
+### The Problem 🤔
+
+Without `for...of`:
+
+```js
+console.log(fruits[0]);
+console.log(fruits[1]);
+console.log(fruits[2]);
+```
+
+You write each index manually.
+
+---
+
+### `for...of`
+
+```js
+let fruits = ["Apple", "Banana", "Mango"];
+
+for (let fruit of fruits) {
+  console.log(fruit);
+}
+```
+
+### Output
+
+```
+Apple
+Banana
+Mango
+```
+
+It automatically gives you each item one by one.
+
+---
+
+# Summary
+
+| Topic             | Use                                       |
+| ----------------- | ----------------------------------------- |
+| Function          | Write once, use many times.               |
+| `for` loop        | Repeat a known number of times.           |
+| `while` loop      | Repeat while a condition is true.         |
+| `do...while` loop | Run once first, then check the condition. |
+| Array             | Store multiple values in one variable.    |
+| `length`          | Number of items in an array.              |
+| `indexOf()`       | Find the position of an item.             |
+| `for...of`        | Loop through every item in an array.      |
